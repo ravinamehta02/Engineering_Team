@@ -20,7 +20,7 @@ crewai install
 ```
 ### Customizing
 
-**Add your `GOOGLE_API_KEY` into the `.env` file**
+**Add `GOOGLE_API_KEY` into the `.env` file**
 
 - Modify `src/engineering_team/config/agents.yaml` to define the agents
 - Modify `src/engineering_team/config/tasks.yaml` to define the tasks
@@ -37,6 +37,6 @@ $ crewai run
 
 This command initializes the engineering_team Crew, assembling the agents and assigning them tasks as defined in configuration.
 
-## Understanding Your Crew
+## Understanding the Crew
 
 The engineering_team Crew is composed of multiple AI agents, each with unique roles, goals, and tools. These agents collaborate on a series of tasks, defined in `config/tasks.yaml`, leveraging their collective skills to achieve complex objectives. The `config/agents.yaml` file outlines the capabilities and configurations of each agent in your crew.
